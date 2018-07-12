@@ -1,3 +1,5 @@
+[Thank You](Home)
+
 [Getting Started](Getting-Started)
 
 [Adding Games](Adding-Games)
