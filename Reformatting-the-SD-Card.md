@@ -1,0 +1,1 @@
+The SD that comes with your Gameboy Zero is pre-configured to setup the buttons, battery monitor, and optimizations. If you need to reformat, follow the instructions listed in the [README.md](https://github.com/sixteenbit/gameboy-zero-setup/blob/master/README.md)
