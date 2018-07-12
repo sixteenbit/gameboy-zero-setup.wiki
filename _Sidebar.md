@@ -1,2 +1,3 @@
 - [Getting Started](Getting-Started)
 - [Adding Games](Adding-Games)
+- [Hotkeys](Hotkeys)
